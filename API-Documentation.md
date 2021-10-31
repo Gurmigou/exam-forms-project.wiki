@@ -1,0 +1,1 @@
+[SwaggerHub](https://app.swaggerhub.com/apis/boglab33/InfopulseStudentsPoll/1.0.1) link to the API documentation
