@@ -1,5 +1,5 @@
 # Welcome
-Welcome to the page of the Infopulse educational project. This project is a survey administrate software. 
+Welcome to the page of the Infopulse educational project. This project is a survey administration software. 
 # About 
 ### Easy to use
 The app allows users to create and answer surveys online in a simple way. 
